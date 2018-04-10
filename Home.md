@@ -1,6 +1,6 @@
-**Welcome to the VEF-Lokaverkefni wiki!**
+# **Welcome to the VEF-Lokaverkefni wiki!**
 
 Hér á þessari síðu getur þú fundið allar þær upplýsingar um hvernig
 verkefni ég ætla að gera og hvernig ég ætla að framkvæma það.
 
-[GitHub]
+**# Hvað getur þú fundið á síðunni**
